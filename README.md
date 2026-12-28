@@ -1,5 +1,7 @@
 # Time Capsule Messenger - WhatsApp Edition 🕰️📱
 
+[![CI](https://github.com/harshith1432/Time-Capsule-Messenger/actions/workflows/ci.yml/badge.svg)](https://github.com/harshith1432/Time-Capsule-Messenger/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Python](https://img.shields.io/badge/python-3.12-blue.svg)
+
 
 A futuristic web application that allows users to write messages today and receive them automatically on WhatsApp at a specific date and time in the future.
 
